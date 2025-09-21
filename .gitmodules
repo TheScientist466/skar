@@ -1,0 +1,6 @@
+[submodule "extlibs/glad"]
+	path = extlibs/glad
+	url = https://github.com/Dav1dde/glad.git
+[submodule "extlibs/glfw"]
+	path = extlibs/glfw
+	url = https://github.com/glfw/glfw.git
